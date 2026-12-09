@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For You</title>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Fredoka:wght@500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="deco" aria-hidden="true">
+  <span style="left:5%;top:10%">&#9825;</span>
+  <span style="right:7%;top:16%">&#10047;</span>
+  <span style="left:10%;bottom:14%">&#10047;</span>
+  <span style="right:12%;bottom:26%">&#9825;</span>
+  <span style="left:48%;top:5%">&#9825;</span>
+</div>
+<div class="rain" id="rain" aria-hidden="true"></div>
+
+<section class="screen on" id="pass">
+  <div class="hang" id="hang">
+    <div class="twine"></div>
+    <div class="bow">&#127872;</div>
+    <div class="frame" id="frame">
+      <img src="main" alt="us">
+    </div>
+  </div>
+  <div class="torn pad-panel">
+    <span class="tag">Enter our passcode &#128062;</span>
+    <div class="boxes" id="boxes"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="keys" id="keys"></div>
+    <div class="hint" id="hint"></div>
+  </div>
+</section>
+
+<section class="screen" id="ask">
+  <p class="psst" id="psst">psst... may ginawa ako para sa'yo &#9825;</p>
+  <h1 id="askTitle">wanna see it?</h1>
+  <div class="sticker big">
+    <img src="cat 5" alt="cat" id="catImg">
+    <img src="cat6" alt="sad" id="sadImg" class="hide">
+  </div>
+  <div class="row" id="row">
+    <button class="btn yes" id="yes">Yes &#9825;</button>
+    <button class="btn no" id="no">No &#9825;</button>
+  </div>
+</section>
+
+<section class="screen" id="intro">
+  <div class="happy" id="happy"></div>
+  <p class="psst">tap anywhere &#9825;</p>
+</section>
+
+<section class="screen" id="hub">
+  <h2 class="bubble">tap each one to open &#9825;</h2>
+  <div class="items">
+    <button class="item" data-open="mem">
+      <img src="images/camera.png" alt="" onerror="this.remove()">
+      <span class="fb">&#128247;</span>
+      <small>our memories</small>
+    </button>
+    <button class="item" data-open="letter">
+      <img src="images/envelope.png" alt="" onerror="this.remove()">
+      <span class="fb">&#128140;</span>
+      <small>my letter</small>
+    </button>
+    <button class="item" data-open="music">
+      <img src="images/cassette.png" alt="" onerror="this.remove()">
+      <span class="fb">&#128252;</span>
+      <small>our song</small>
+    </button>
+  </div>
+</section>
+
+<section class="screen top" id="mem">
+  <button class="back" data-open="hub">&larr; back</button>
+  <div class="logo" aria-label="Memories"><b>M</b><b>e</b><b>m</b><b>o</b><b>r</b><b>i</b><b>e</b><b>s</b></div>
+  <div class="search">
+    <span>&#128269;</span>
+    <input id="q" placeholder="Search our memories..." autocomplete="off">
+    <span id="clr" class="x">&#10005;</span>
+  </div>
+  <div id="pre">
+    <strong>Every search leads back to us &#9825;</strong>
+    <p class="sm">Type anything and press Enter to reveal our memories</p>
+    <div class="chips"><span>our memories</span><span>you &amp; me</span><span>forever &#9825;</span></div>
+  </div>
+  <div id="res" class="hide">
+    <div class="resHead"><b>Our Memories &#9825;</b><span>4 photos</span></div>
+    <div class="grid">
+      <figure><img src="Babi1" alt="memory 1"><figcaption>us &#9825;</figcaption></figure>
+      <figure><img src="babi2" alt="memory 2"><figcaption>You &amp; Me</figcaption></figure>
+      <figure><img src="babi3" alt="memory 3"><figcaption>paborito ko 'to</figcaption></figure>
+      <figure><img src="babi4" alt="memory 4"><figcaption>more to come &#9825;</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="letter">
+  <button class="back" data-open="hub">&larr; back</button>
+  <div class="paper">
+    <div class="tape"></div>
+    <h3 class="to">Happy 2nd monthsaryyy! &#9825;</h3>
+    <p>Happy monthsary, My cutie patotie, my cutie, my cuteness overload babi, Another month with you, and I still smile every time I think of us. Thank you for choosing me, for staying, and for making every ordinary day feel special.</p>
+    <p>I love how we laugh over the silliest things, how comfortable I feel with you, and how you make even the hardest days lighter. Every moment with you is something I treasure.</p>
+    <p>No matter where life takes us, I hope we never stop growing together, supporting each other, and creating memories we'll always be proud of.</p>
+    <p>Here's to more months, more laughs, and more adventures with you. Thank you for being my favorite person.</p>
+    <p class="sign">Happy monthsary, I love you so much!  &#9825;</p>
+    <div class="sticker dog">
+      <img src="images/dog.png" alt="" onerror="this.remove()">
+      <span class="fb">&#128054;</span>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="music">
+  <button class="back" data-open="hub">&larr; back</button>
+  <div class="paper player">
+    <div class="tape"></div>
+    <div class="art" id="art">
+      <img src="Babi1" alt="" onerror="this.remove()">
+      <span class="fb">&#9834;</span>
+    </div>
+    <h2 id="songTitle"> &#9825;</h2>
+    <p class="sm">My cutie patotie, my cutie, my cuteness overload babi</p>
+    <audio id="aud" src="Beautiful In White - Shane Filan (Lyrics).mp3.m4a" preload="none"></audio>
+    <input type="range" id="seek" value="0" min="0" max="100" aria-label="Seek">
+    <div class="ctrl">
+      <button id="rew" aria-label="Restart">&#9198;&#xFE0E;</button>
+      <button id="pp" aria-label="Play">&#9654;&#xFE0E;</button>
+      <button id="loop" aria-label="Loop">&#128257;&#xFE0E;</button>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
